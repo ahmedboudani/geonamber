@@ -5,6 +5,9 @@ on:
     branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build-apk:
     runs-on: ubuntu-latest
@@ -48,10 +51,23 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
+          cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/debug/GeoNombre.apk
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: GeoNombre-debug-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: android/app/build/outputs/apk/debug/GeoNombre.apk
           retention-days: 30
+
+      - name: Publish APK to GitHub Release (Direct Public Link)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: GeoNombre (Android APK)
+          body: |
+            ## تحميل تطبيق جيونمبر (GeoNombre) للأندرويد
+            - **تحميل مباشر:** اضغط على ملف **`GeoNombre.apk`** بالأسفل ثم ثبّته على هاتفك.
+            - **نسخة الويب (PWA):** https://ahmedboudani.github.io/geonamber/
+          files: android/app/build/outputs/apk/debug/GeoNombre.apk
+          make_latest: 'true'

@@ -1,8 +1,8 @@
 # GeoNombre | جيونمبر
 
 برنامج رياضيات وهندسة تفاعلية ديناميكية شبيه بـ **GeoGebra**، يعمل من **قاعدة كود واحدة** كـ:
-- **تطبيق ويب / PWA** (قابل للتثبيت على المتصفح والهاتف ويعمل دون إنترنت).
-- **تطبيق أندرويد أصلي (Android App / APK)** عبر **Capacitor**.
+- **تطبيق ويب / PWA:** [https://ahmedboudani.github.io/geonamber/](https://ahmedboudani.github.io/geonamber/) (قابل للتثبيت على المتصفح والهاتف ويعمل دون إنترنت).
+- **تطبيق أندرويد (APK مباشر):** [تحميل GeoNombre.apk](https://github.com/ahmedboudani/geonamber/releases/latest/download/GeoNombre.apk) (أو عبر [صفحة الإصدارات](https://github.com/ahmedboudani/geonamber/releases/latest)).
 
 مبني بـ **React + TypeScript + Vite + Canvas 2D + Three.js WebGL** مع دعم كامل للغتين **العربية (RTL)** و**الإنجليزية (LTR)**.
 
