@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GeoNombre</string>
+    <string name="title_activity_main">GeoNombre</string>
+    <string name="package_name">com.geonombre.app</string>
+    <string name="custom_url_scheme">com.geonombre.app</string>
+</resources>
